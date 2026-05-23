@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1 class="logo">MiWeb</h1>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button id="darkModeBtn">🌙</button>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h2>Bienvenido a mi página web</h2>
+        <p>Proyecto creado con HTML, CSS y JavaScript</p>
+        <button onclick="mostrarMensaje()">Haz Click</button>
+    </section>
+
+    <section id="servicios" class="servicios">
+        <h2>Servicios</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Diseño Web</h3>
+                <p>Creación de sitios modernos y responsive.</p>
+            </div>
+
+            <div class="card">
+                <h3>JavaScript</h3>
+                <p>Interactividad y animaciones para páginas web.</p>
+            </div>
+
+            <div class="card">
+                <h3>UI/UX</h3>
+                <p>Diseños atractivos y fáciles de usar.</p>
+            </div>
+        </div>
+    </section>
+
+  <section id="galeria" class="galeria">
+    <h2>Galería</h2>
+
+    <div class="imagenes">
+        <img src="img/foto1.jpg" alt="Imagen 1">
+        <img src="img/foto2.png" alt="Imagen 2">
+        <img src="img/foto3.jpg" alt="Imagen 3">
+    </div>
+</section>
+
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+
+        <form id="formulario">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo" required>
+            <textarea placeholder="Escribe tu mensaje"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 - Proyecto HTML CSS JS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
